@@ -77,13 +77,16 @@ pub fn start() {
                     }
                     // Follow the browser's language, except a CJK one. CJK coverage comes from
                     // optional craft-fonts input, not a guaranteed web font set, so a CJK browser
-                    // cannot be assumed to render localized labels without tofu. Users can still
-                    // choose a language explicitly.
+                    // cannot be assumed to render localized labels without tofu. Tamil is followed
+                    // only when this build embeds a face that draws it. Users can still choose a
+                    // language explicitly.
                     let browser = gridcraft_ui_egui::i18n::Language::system();
+                    let tamil_without_face = browser == gridcraft_ui_egui::i18n::Language::Ta && !gridcraft_ui_egui::theme::craft_fonts_cover("தமிழ்");
                     if !matches!(
                         browser,
                         gridcraft_ui_egui::i18n::Language::Zh | gridcraft_ui_egui::i18n::Language::Ja | gridcraft_ui_egui::i18n::Language::Ko
-                    ) {
+                    ) && !tamil_without_face
+                    {
                         app.ui.language = browser;
                     }
                     // Preferences from an earlier visit (#1562), as the desktop app reads `ui.json`

@@ -4,8 +4,9 @@
 //! The interface language is a preference ([`crate::UiState::language`]): on first run it defaults
 //! to the system's language ([`Language::system`]), and the View tab switches it by hand.
 //!
-//! CJK fonts stay system-provided: [`crate::theme`] appends available CJK faces to every family so
-//! Japanese, Chinese and Korean labels and workbook text can render without bundling font files.
+//! CJK and Tamil fonts stay system-provided: [`crate::theme`] appends available CJK and Tamil faces
+//! to every family so Japanese, Chinese, Korean and Tamil labels and workbook text can render
+//! without bundling font files; a craft-fonts build embeds its own faces too.
 
 use serde::{Deserialize, Serialize};
 
@@ -24,6 +25,7 @@ mod pt;
 mod ro;
 mod ru;
 mod sr;
+mod ta;
 mod tr;
 mod uk;
 mod vi;
@@ -53,10 +55,11 @@ pub enum Language {
     Vi,
     Nl,
     Ro,
+    Ta,
 }
 
 impl Language {
-    pub const ALL: [Self; 19] = [
+    pub const ALL: [Self; 20] = [
         Self::En,
         Self::Es,
         Self::El,
@@ -76,11 +79,13 @@ impl Language {
         Self::Nl,
         Self::Ro,
         Self::Tr,
+        Self::Ta,
     ];
 
     /// Every language in the order the switcher lists them: English first (the source language),
     /// then the rest by their own name with accents folded, so Čeština sits under C. Names in
-    /// other scripts follow the Latin ones in code point order: Cyrillic, then the CJK languages.
+    /// other scripts follow the Latin ones in code point order: Cyrillic, Tamil, then the CJK
+    /// languages.
     pub fn for_picker() -> Vec<Self> {
         let mut rest: Vec<Self> = Self::ALL.into_iter().filter(|l| *l != Self::En).collect();
         rest.sort_by_cached_key(|l| name_sort_key(l.name()));
@@ -109,6 +114,7 @@ impl Language {
             Self::Vi => "Tiếng Việt",
             Self::Nl => "Nederlands",
             Self::Ro => "Română",
+            Self::Ta => "தமிழ்",
         }
     }
 
@@ -134,6 +140,7 @@ impl Language {
             Self::Vi => "vi",
             Self::Nl => "nl",
             Self::Ro => "ro",
+            Self::Ta => "ta",
         }
     }
 
@@ -168,6 +175,7 @@ impl Language {
             "vi" => Some(Self::Vi),
             "nl" => Some(Self::Nl),
             "ro" => Some(Self::Ro),
+            "ta" => Some(Self::Ta),
             _ => None,
         }
     }
@@ -219,6 +227,7 @@ impl Language {
             Self::Vi => vi::translate(text),
             Self::Nl => nl::translate(text),
             Self::Ro => ro::translate(text),
+            Self::Ta => ta::translate(text),
         }
     }
 
@@ -503,6 +512,10 @@ mod tests {
         assert_eq!(Language::from_tag("ro-RO"), Some(Language::Ro));
         assert_eq!(Language::from_tag("ro_MD.UTF-8"), Some(Language::Ro));
         assert_eq!(Language::parse("ro"), Some(Language::Ro));
+        assert_eq!(Language::from_tag("ta-IN"), Some(Language::Ta));
+        assert_eq!(Language::from_tag("ta_IN.UTF-8"), Some(Language::Ta));
+        assert_eq!(Language::from_tag("ta-LK"), Some(Language::Ta));
+        assert_eq!(Language::parse("ta"), Some(Language::Ta));
     }
     #[test]
     fn an_unset_language_preference_is_english_until_the_app_applies_the_system_one() {

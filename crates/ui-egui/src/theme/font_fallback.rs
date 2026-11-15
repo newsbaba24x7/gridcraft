@@ -125,6 +125,7 @@ pub(super) fn fallback_faces(han: HanOrder) -> Vec<(&'static str, Vec<(String, u
         ("sys-cjk-hangul", cjk_hangul()),
         ("sys-thai", thai()),
         ("sys-lao", lao()),
+        ("sys-tamil", tamil()),
         ("sys-hebrew", hebrew()),
         ("sys-arabic", arabic()),
         ("sys-symbols", symbols()),
@@ -291,6 +292,19 @@ pub(super) fn lao() -> Vec<(String, u32)> {
         v.push((format!("{d}/Phetsarath_OT.ttf"), 0));
     }
     v
+}
+
+/// Tamil faces. Windows has Nirmala UI (Windows 8 and later) and Latha; macOS has Tamil Sangam MN
+/// and Tamil MN; Linux usually has Noto Sans Tamil or Lohit Tamil.
+#[cfg(not(target_arch = "wasm32"))]
+pub(super) fn tamil() -> Vec<(String, u32)> {
+    script_fonts(
+        &["Nirmala.ttc", "Nirmala.ttf", "latha.ttf"],
+        &["/System/Library/Fonts/Supplemental/Tamil Sangam MN.ttc", "/System/Library/Fonts/Supplemental/Tamil MN.ttc"],
+        &["NotoSansTamil-Regular.ttf", "lohit-tamil/Lohit-Tamil.ttf", "Lohit-Tamil.ttf"],
+        // Fedora ships the variable Noto Sans Tamil; its default instance is Regular.
+        "/usr/share/fonts/google-noto-vf/NotoSansTamil[wght].ttf",
+    )
 }
 
 /// Hebrew faces. Windows has David and FrankRuehl (and Tahoma/Courier New carry Hebrew); macOS has
