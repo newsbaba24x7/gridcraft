@@ -1915,6 +1915,184 @@ pub(super) fn translate(text: &str) -> Option<&'static str> {
         "Show vertical scroll bar" => "செங்குத்து உருள் பட்டியைக் காட்டு",
         "Show horizontal scroll bar" => "கிடைமட்ட உருள் பட்டியைக் காட்டு",
         "Display options for this workbook" => "இந்தப் பணிப்புத்தகத்துக்கான காட்சி விருப்பங்கள்",
+        "100% Stacked Line" => "100% அடுக்கிய கோடு",
+        "100% Stacked Line with Markers" => "குறியீடுகளுடன் 100% அடுக்கிய கோடு",
+        "2-Color Scale" => "2-வண்ண அளவுகோல்",
+        "3-Color Scale" => "3-வண்ண அளவுகோல்",
+        "A % can't be combined with a link in an equation." => "சமன்பாட்டில் %-ஐ இணைப்புடன் சேர்க்க முடியாது.",
+        "A calculated field can't use Distinct Count." => "கணக்கிடப்பட்ட புலம் தனித்த எண்ணிக்கையைப் பயன்படுத்த முடியாது.",
+        "Add Level" => "நிலையைச் சேர்",
+        "Add or Remove Selection" => "தேர்வில் சேர் அல்லது நீக்கு",
+        "An equation can be at most 4096 bytes long." => "ஒரு சமன்பாடு அதிகபட்சம் 4096 பைட்டுகள் நீளம் இருக்கலாம்.",
+        "An equation can have at most 2500 matrix cells (rows times the widest row)." => {
+            "ஒரு சமன்பாட்டில் அதிகபட்சம் 2500 அணிக் கலங்கள் இருக்கலாம் (வரிசைகளின் எண்ணிக்கை × மிக அகலமான வரிசை)."
+        }
+        "AutoSum (⌘⇧T)" => "தானியங்கு கூட்டல் (⌘⇧T)",
+        "Bold (⌘B)" => "தடிமன் (⌘B)",
+        "Can't use function '{function}' in math mode" => "கணித முறையில் '{function}' செயற்கூற்றைப் பயன்படுத்த முடியாது",
+        "Can't use function '{function}' in text mode" => "உரை முறையில் '{function}' செயற்கூற்றைப் பயன்படுத்த முடியாது",
+        "Cannot use both \\tag and \\nonumber in the same row" => "ஒரே வரிசையில் \\tag, \\nonumber இரண்டையும் பயன்படுத்த முடியாது",
+        "Circular References: {cell}" => "சுழல் குறிப்புகள்: {cell}",
+        "Close the Sort dialog before switching or changing worksheets." => {
+            "வேறு பணித்தாளுக்குச் செல்லும் முன்போ பணித்தாள்களை மாற்றும் முன்போ வரிசைப்படுத்து உரையாடலை மூடவும்."
+        }
+        "Column {letters}" => "நெடுவரிசை {letters}",
+        "Copy (⌘C)" => "நகலெடு (⌘C)",
+        "Copy Level" => "நிலையை நகலெடு",
+        "Cumulative %" => "திரள் %",
+        "Cut (⌘X)" => "வெட்டு (⌘X)",
+        "Delete Level" => "நிலையை நீக்கு",
+        "Distinct Count" => "தனித்த எண்ணிக்கை",
+        "Double subscript" => "இரட்டைக் கீழொட்டு",
+        "Double superscript" => "இரட்டை மேலொட்டு",
+        "Edit Formatting Rule" => "வடிவமைப்பு விதியைத் திருத்து",
+        "Edit the Rule Description" => "விதியின் விளக்கத்தைத் திருத்து",
+        "Equations can nest at most 32 levels deep." => "சமன்பாடுகளை அதிகபட்சம் 32 நிலைகள் ஆழம் வரை உள்ளடுக்கலாம்.",
+        "Error at character {position}: {message}" => "{position}-ஆம் எழுத்தில் பிழை: {message}",
+        "Exit" => "வெளியேறு",
+        "Expected & or \\\\ or \\cr or \\end, got '{got}'" => "&, \\\\, \\cr அல்லது \\end எதிர்பார்க்கப்பட்டது, ஆனால் '{got}' கிடைத்தது",
+        "Expected '{expected}', got '{got}'" => "'{expected}' எதிர்பார்க்கப்பட்டது, ஆனால் '{got}' கிடைத்தது",
+        "Expected URL" => "URL எதிர்பார்க்கப்பட்டது",
+        "Expected \\end after environment body" => "சூழலின் உள்ளடக்கத்துக்குப் பின் \\end எதிர்பார்க்கப்பட்டது",
+        "Expected \\right after \\left" => "\\left-க்குப் பின் \\right எதிர்பார்க்கப்பட்டது",
+        "Expected ]" => "] எதிர்பார்க்கப்பட்டது",
+        "Expected argument for {command}" => "{command}-க்கு அளவுரு எதிர்பார்க்கப்பட்டது",
+        "Expected argument to \\begin{{name}}" => "\\begin{{name}}-க்கு அளவுரு எதிர்பார்க்கப்பட்டது",
+        "Expected color token" => "நிற மதிப்பு எதிர்பார்க்கப்பட்டது",
+        "Expected column alignment character" => "நெடுவரிசைச் சீரமைப்பு எழுத்து எதிர்பார்க்கப்பட்டது",
+        "Expected delimiter as argument to '{function}'" => "'{function}'-க்கு அளவுருவாக அடைப்புக்குறி எதிர்பார்க்கப்பட்டது",
+        "Expected group after '{symbol}'" => "'{symbol}'-க்குப் பின் குழு எதிர்பார்க்கப்பட்டது",
+        "Expected group as argument to '{function}'" => "'{function}'-க்கு அளவுருவாகக் குழு எதிர்பார்க்கப்பட்டது",
+        "Expected l or c or r" => "l, c அல்லது r எதிர்பார்க்கப்பட்டது",
+        "Expected raw style for \\htmlStyle" => "\\htmlStyle-க்கு மூலப் பாணி எதிர்பார்க்கப்பட்டது",
+        "Expected size for \\raisebox" => "\\raisebox-க்கு அளவு எதிர்பார்க்கப்பட்டது",
+        "Expected size for \\rule height" => "\\rule உயரத்துக்கு அளவு எதிர்பார்க்கப்பட்டது",
+        "Expected size for \\rule width" => "\\rule அகலத்துக்கு அளவு எதிர்பார்க்கப்பட்டது",
+        "Extend Selection" => "தேர்வை நீட்டு",
+        "Extra }" => "கூடுதல் }",
+        "Filter (⌘⇧F)" => "வடிகட்டி (⌘⇧F)",
+        "Flash Fill (⌘E)" => "ஃபிளாஷ் நிரப்பு (⌘E)",
+        "Format Control: {name}" => "கட்டுப்பாட்டை வடிவமை: {name}",
+        "Format Style:" => "வடிவப் பாணி:",
+        "Format all cells based on their values" => "எல்லாக் கலங்களையும் அவற்றின் மதிப்புகளின் அடிப்படையில் வடிவமை",
+        "Format only cells that contain" => "இவற்றைக் கொண்ட கலங்களை மட்டும் வடிவமை",
+        "Format only top or bottom ranked values" => "தரவரிசையில் மேலே அல்லது கீழே உள்ள மதிப்புகளை மட்டும் வடிவமை",
+        "Format only unique or duplicate values" => "தனித்த அல்லது நகல் மதிப்புகளை மட்டும் வடிவமை",
+        "Format only values that are above or below average" => "சராசரிக்கு மேல் அல்லது கீழ் உள்ள மதிப்புகளை மட்டும் வடிவமை",
+        "Got function '{function}' with no arguments as \\tag" => "அளவுருக்கள் இல்லாத '{function}' செயற்கூறு \\tag ஆக வந்துள்ளது",
+        "Got function '{function}' with no arguments as argument to '{parent}'" => {
+            "அளவுருக்கள் இல்லாத '{function}' செயற்கூறு '{parent}'-இன் அளவுருவாக வந்துள்ளது"
+        }
+        "Got function '{function}' with no arguments as subscript" => "அளவுருக்கள் இல்லாத '{function}' செயற்கூறு கீழொட்டாக வந்துள்ளது",
+        "Got function '{function}' with no arguments as superscript" => "அளவுருக்கள் இல்லாத '{function}' செயற்கூறு மேலொட்டாக வந்துள்ளது",
+        "Growth Trend" => "வளர்ச்சிப் போக்கு",
+        "Height: {points} ({pixels} pixels)" => "உயரம்: {points} ({pixels} பிக்சல்கள்)",
+        "Highest value" => "மிக உயர்ந்த மதிப்பு",
+        "Insert Link (⌘K)" => "இணைப்பைச் செருகு (⌘K)",
+        "Invalid color: '{color}'" => "தவறான நிறம்: '{color}'",
+        "Invalid column alignment for array" => "array-க்குத் தவறான நெடுவரிசைச் சீரமைப்பு",
+        "Invalid column alignment for subarray" => "subarray-க்குத் தவறான நெடுவரிசைச் சீரமைப்பு",
+        "Invalid delimiter '{delimiter}' after '{function}'" => "'{function}'-க்குப் பின் தவறான அடைப்புக்குறி '{delimiter}'",
+        "Invalid delimiter type '{type}'" => "தவறான அடைப்புக்குறி வகை '{type}'",
+        "Invalid delimiter type '{type}' after '{function}'" => "'{function}'-க்குப் பின் தவறான அடைப்புக்குறி வகை '{type}'",
+        "Invalid environment name" => "தவறான சூழல் பெயர்",
+        "Invalid environment name character: {character}" => "சூழல் பெயரில் தவறான எழுத்து: {character}",
+        "Invalid size: '{size}'" => "தவறான அளவு: '{size}'",
+        "Invalid unit: '{unit}'" => "தவறான அலகு: '{unit}'",
+        "Italic (⌘I)" => "சாய்வு (⌘I)",
+        "Largest to Smallest" => "பெரியது முதல் சிறியது வரை",
+        "Linear Trend" => "நேரியல் போக்கு",
+        "Lowest value" => "மிகக் குறைந்த மதிப்பு",
+        "Macro definitions are not supported in equations." => "சமன்பாடுகளில் மேக்ரோ வரையறைகள் ஆதரிக்கப்படவில்லை.",
+        "Macro “{name}” stopped: {message}" => "“{name}” மேக்ரோ நின்றது: {message}",
+        "Midpoint" => "நடுப்புள்ளி",
+        "Mismatch: \\begin{{begin}} matched by \\end{{end}}" => "பொருந்தவில்லை: \\begin{{begin}}-ஐ \\end{{end}} மூடுகிறது",
+        "Mismatched {command}" => "இணையில்லாத {command}",
+        "More Rules…" => "மேலும் விதிகள்…",
+        "More entries not shown" => "மேலும் உள்ளீடுகள் காட்டப்படவில்லை",
+        "Move Down" => "கீழே நகர்த்து",
+        "Move Up" => "மேலே நகர்த்து",
+        "Multiple \\nonumber in a row" => "ஒரு வரிசையில் பல \\nonumber",
+        "Multiple \\tag in a row" => "ஒரு வரிசையில் பல \\tag",
+        "No such environment: {name}" => "இந்தச் சூழல் இல்லை: {name}",
+        "Order" => "வரிசைமுறை",
+        "Pareto" => "பரேட்டோ",
+        "Paste (⌘V)" => "ஒட்டு (⌘V)",
+        "Paste Special|Add" => "கூட்டு",
+        "Percentile" => "சதமானம்",
+        "Picture: {alt}" => "படம்: {alt}",
+        "Print Selection" => "தேர்வை அச்சிடு",
+        "Ran macro “{name}” ({steps} step)" => "“{name}” மேக்ரோ இயக்கப்பட்டது ({steps} படி)",
+        "Ran macro “{name}” ({steps} steps)" => "“{name}” மேக்ரோ இயக்கப்பட்டது ({steps} படிகள்)",
+        "Recording stopped" => "பதிவு நிறுத்தப்பட்டது",
+        "Recursion limit exceeded" => "மீள்சுழல் வரம்பு மீறப்பட்டது",
+        "Redo (⌘Y)" => "மீண்டும் செய் (⌘Y)",
+        "Return to the original worksheet to sort, or cancel." => "வரிசைப்படுத்த அசல் பணித்தாளுக்குத் திரும்பவும், அல்லது ரத்துசெய்யவும்.",
+        "Save (⌘S)" => "சேமி (⌘S)",
+        "Saved macro “{name}” ({steps} step)" => "“{name}” மேக்ரோ சேமிக்கப்பட்டது ({steps} படி)",
+        "Saved macro “{name}” ({steps} steps)" => "“{name}” மேக்ரோ சேமிக்கப்பட்டது ({steps} படிகள்)",
+        "Search commands (⌘⇧Space)" => "கட்டளைகளைத் தேடு (⌘⇧Space)",
+        "Select a Rule Type" => "விதி வகையைத் தேர்ந்தெடு",
+        "Smallest to Largest" => "சிறியது முதல் பெரியது வரை",
+        "Sort Ascending" => "ஏறுவரிசையில் வரிசைப்படுத்து",
+        "Sort Descending" => "இறங்குவரிசையில் வரிசைப்படுத்து",
+        "Sort On" => "வரிசைப்படுத்தும் அடிப்படை",
+        "Sort|Column" => "நெடுவரிசை",
+        "Summarize by Distinct Count" => "தனித்த எண்ணிக்கையால் தொகு",
+        "Table (⌘T)" => "அட்டவணை (⌘T)",
+        "Text to Columns|Comma" => "காற்புள்ளி",
+        "This equation could not be laid out." => "இந்தச் சமன்பாட்டை அமைக்க முடியவில்லை.",
+        "This equation is too large to draw." => "இந்தச் சமன்பாடு வரைய முடியாத அளவுக்குப் பெரியது.",
+        "This rule type isn't available yet." => "இந்த விதி வகை இன்னும் கிடைக்கவில்லை.",
+        "Too many expansions: infinite loop or need to increase maxExpand setting" => {
+            "விரிவாக்கங்கள் மிக அதிகம்: முடிவில்லாச் சுழற்சி, அல்லது maxExpand அமைப்பை அதிகரிக்க வேண்டும்"
+        }
+        "Too many math in a row: expected {expected}, but got {got}" => {
+            "ஒரு வரிசையில் கணிதப் பகுதிகள் மிக அதிகம்: {expected} எதிர்பார்க்கப்பட்டது, ஆனால் {got} கிடைத்தது"
+        }
+        "Too many tab characters: &" => "தாவல் எழுத்துகள் மிக அதிகம்: &",
+        "Undefined control sequence: {name}" => "வரையறுக்கப்படாத கட்டுப்பாட்டுத் தொடர்: {name}",
+        "Underline (⌘U)" => "அடிக்கோடு (⌘U)",
+        "Undo (⌘Z)" => "செயல்தவிர் (⌘Z)",
+        "Unexpected end of CD row after @" => "@-க்குப் பின் CD வரிசை எதிர்பாராமல் முடிந்தது",
+        "Unexpected end of input in a macro argument" => "மேக்ரோ அளவுருவில் உள்ளீடு எதிர்பாராமல் முடிந்தது",
+        "Unknown CD directive: @{directive}" => "தெரியாத CD ஆணை: @{directive}",
+        "Unknown column alignment: {alignment}" => "தெரியாத நெடுவரிசைச் சீரமைப்பு: {alignment}",
+        "Use a formula to determine which cells to format" => "எந்தக் கலங்களை வடிவமைப்பது என்பதைத் தீர்மானிக்க ஒரு சூத்திரத்தைப் பயன்படுத்து",
+        "Width: {chars} ({pixels} pixels)" => "அகலம்: {chars} ({pixels} பிக்சல்கள்)",
+        "\\@char has non-numeric argument {argument}" => "\\@char-க்கு எண் அல்லாத அளவுரு {argument} உள்ளது",
+        "\\@char with invalid code point {code}" => "\\@char-இல் தவறான குறியீட்டுப் புள்ளி {code}",
+        "\\middle must be within \\left and \\right" => "\\middle, \\left-க்கும் \\right-க்கும் இடையில் இருக்க வேண்டும்",
+        "\\nonumber must appear at the end of the row" => "\\nonumber வரிசையின் இறுதியில் வர வேண்டும்",
+        "\\tag must appear at the end of the row after the equation body" => "\\tag வரிசையின் இறுதியில், சமன்பாட்டு உள்ளடக்கத்துக்குப் பின் வர வேண்டும்",
+        "\\tag requires an argument" => "\\tag-க்கு ஓர் அளவுரு தேவை",
+        "\\verb assertion failed" => "\\verb சரிபார்ப்பு தோல்வியடைந்தது",
+        "only one infix operator per group" => "ஒரு குழுவுக்கு ஓர் இடைச்செயற்குறி மட்டுமே",
+        "prooftree ended with {count} proof stack item(s), expected 1" => {
+            "prooftree {count} நிரூபண அடுக்கு உருப்படி(கள்) உடன் முடிந்தது, 1 எதிர்பார்க்கப்பட்டது"
+        }
+        "without {key}: another macro took it while recording" => "{key} இல்லாமல்: பதிவுசெய்யும்போது வேறொரு மேக்ரோ அதை எடுத்துக்கொண்டது",
+        "{command} needs {count} premise(s), but only {available} available" => "{command}-க்கு {count} முன்கோள்(கள்) தேவை, ஆனால் {available} மட்டுமே உள்ளன",
+        "{command} valid only as a supported bussproofs command within prooftree" => {
+            "prooftree-க்குள் ஆதரிக்கப்படும் bussproofs கட்டளையாக மட்டுமே {command} செல்லும்"
+        }
+        "{command} valid only within array environment" => "array சூழலுக்குள் மட்டுமே {command} செல்லும்",
+        "{subarray} can contain only one column" => "{subarray}-இல் ஒரே ஒரு நெடுவரிசை மட்டுமே இருக்கலாம்",
+        "There's a problem with this formula: “{formula}”. At character {position}, use “{separator}” between function arguments." => {
+            "இந்தச் சூத்திரத்தில் ஒரு சிக்கல் உள்ளது: “{formula}”. {position}-ஆம் எழுத்தில், செயற்கூறு அளவுருக்களுக்கு இடையில் “{separator}” பயன்படுத்தவும்."
+        }
+        "There's a problem with this formula: “{formula}”. Check the formula near character {position}." => {
+            "இந்தச் சூத்திரத்தில் ஒரு சிக்கல் உள்ளது: “{formula}”. {position}-ஆம் எழுத்துக்கு அருகில் சூத்திரத்தைச் சரிபார்க்கவும்."
+        }
+        "This workbook has a PivotTable with a Distinct Count value field. In the .xlsx file it is stored as a plain Count plus a marker that only GridCraft reads, so Excel's Refresh turns it into a plain count." => {
+            "இந்தப் பணிப்புத்தகத்தில் தனித்த எண்ணிக்கை மதிப்புப் புலம் கொண்ட ஒரு PivotTable உள்ளது. .xlsx கோப்பில் அது வெறும் எண்ணிக்கையாகவும், GridCraft மட்டுமே படிக்கும் ஒரு குறிப்பானுடனும் சேமிக்கப்படுகிறது. அதனால் Excel-இல் புதுப்பித்தால் அது வெறும் எண்ணிக்கையாக மாறிவிடும்."
+        }
+        "prooftree has a \\LeftLabel or \\RightLabel without a following inference command" => {
+            "prooftree-இல் \\LeftLabel அல்லது \\RightLabel உள்ளது, ஆனால் அதைத் தொடர்ந்து உய்த்தறிதல் கட்டளை இல்லை"
+        }
+        "{count} engine commands are available. See docs/mcp.md and docs/control-protocol.md." => {
+            "{count} இயந்திரக் கட்டளைகள் கிடைக்கின்றன. docs/mcp.md, docs/control-protocol.md ஆகியவற்றைப் பார்க்கவும்."
+        }
         _ => return None,
     })
 }
